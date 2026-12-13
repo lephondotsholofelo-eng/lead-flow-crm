@@ -1,8 +1,8 @@
-# FUTURE_FS_02
+# LeadFlow
 
 ## Overview
 
-FUTURE_FS_02 is a full-stack web application that introduces backend logic and database integration. The project focuses on handling structured data, implementing CRUD operations, and improving application scalability.
+LeadFlow is a full-stack web application that introduces backend logic and database integration. The project focuses on handling structured data, implementing CRUD operations, and improving application scalability.
 
 ## Tech Stack
 
